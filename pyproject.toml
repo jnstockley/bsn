@@ -15,7 +15,7 @@ classifiers = [
 dependencies = [
     "aiohttp==3.14.5",
     "apprise==2.4.0",
-    "google-api-python-client==2.203.0",
+    "google-api-python-client==2.204.1",
     "pytz==2026.6",
     "sqlalchemy==2.1.10",
     "python-dotenv==1.2.4",
