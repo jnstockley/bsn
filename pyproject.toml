@@ -18,7 +18,7 @@ dependencies = [
     "google-api-python-client==2.204.1",
     "pytz==2026.6",
     "sqlalchemy==2.1.10",
-    "python-dotenv==1.2.4",
+    "python-dotenv==1.2.5",
 ]
 [project.urls]
 Homepage = "https://github.com/jnstockley/python-starter"
